@@ -1,0 +1,15 @@
+.env
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+backend/.venv/
+backend/.mypy_cache/
+
+mobile/grievance_mobile/.dart_tool/
+mobile/grievance_mobile/.packages
+mobile/grievance_mobile/build/
+mobile/grievance_mobile/.flutter-plugins
+mobile/grievance_mobile/.flutter-plugins-dependencies
